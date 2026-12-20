@@ -8,8 +8,8 @@ import {
   formatKickoff,
   formatDay,
 } from "../utils/matches";
+import { BASE } from "../utils/sportsapi";
 
-const BASE = "https://www.thesportsdb.com/api/v1/json/123";
 const REFRESH = 30 * 60 * 1000;
 
 export default function TeamMatches({ team }) {
