@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* body {
+  background-color: #fdfaf6;
+} */
+body {
+  background-color: #582a12;
+  background-image:
+    linear-gradient(to bottom, #1406033b, #14060369),
+    /* dark overlay for readability */
+    url("../src/assets/Sunset-Seaside-Cat-Café.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+@theme {
+  /* Fonts: pixel-style display font to match the artwork */
+  --font-display: "Pixelify Sans", "DM Serif Display", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Raw palette, sampled from the image */
+  --color-ocean-blue: #3052d3;
+  --color-deep-blue: #0c52d0;
+  --color-sunset-purple: #6455df;
+  --color-sunset-pink: #ec5884;
+  --color-sunset-orange: #fd843d;
+  --color-sunset-yellow: #fdf178;
+  --color-wood-dark: #582a12;
+  --color-wood-brown: #8e2423;
+  --color-wood-orange: #b53216;
+  --color-accent-pink: #e70b69;
+  --color-accent-coral: #fc6a56;
+  --color-night: #140603;
+
+  /* Text: warm cream instead of pure white */
+  --color-cream: #fff1dc;
+  --color-cream-muted: #e3c4a4;
+
+  /* Semantic tokens (the ones your components use) */
+  --color-cafe-bg: #140603;
+  --color-cafe-hero: #140603a6; /* night at ~65% */
+  --color-cafe-card: #140603cc; /* night at ~80% */
+  --color-cafe-control: #582a12d9; /* wood-dark, mostly opaque */
+  --color-cafe-inset: #582a1266; /* wood-dark, translucent, for notes or empty heatmap cells */
+  --color-cafe-border: #fd843d66; /* sunset orange at 40% */
+  --color-cafe-card-border: #fd843d33; /* sunset orange at 20% */
+  --color-cafe-ink: #fff1dc;
+  --color-cafe-muted: #e3c4a4;
+  --color-cafe-accent: #fdf178; /* icons, active states */
+  --color-cafe-accent-2: #fc6a56; /* hover, links */
+
+  /* GitHub heatmap: wood, then orange, then sun */
+  --color-cafe-activity-low: #b53216;
+  --color-cafe-activity-mid: #fd843d;
+  --color-cafe-activity-high: #fdf178;
+
+  /* Shadows */
+  --shadow-cafe: 0 10px 30px #14060399;
+  --shadow-glow: 0 0 24px #fd843d40;
+}
