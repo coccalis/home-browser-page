@@ -4,6 +4,7 @@ import QuickLinks from "./components/QuickLinks";
 import { FaChevronDown } from "react-icons/fa6";
 import Todos from "./components/Todos";
 import Notes from "./components/Notes";
+import Countdown from "./components/Countdown";
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
             <div className="flex flex-col gap-4 lg:row-span-3 lg:grid lg:grid-rows-subgrid">
               <Todos />
               <Notes />
+              <Countdown />
             </div>
             <div></div>
             <div></div>
