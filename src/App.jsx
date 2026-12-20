@@ -1,5 +1,4 @@
 import Hero from "./components/Hero";
-import Card from "./components/Card";
 import QuickLinks from "./components/QuickLinks";
 import { FaChevronDown } from "react-icons/fa6";
 import Todos from "./components/Todos";
@@ -7,6 +6,7 @@ import Notes from "./components/Notes";
 import Countdown from "./components/Countdown";
 import { useWeather } from "./hooks/useWeather";
 import Weather from "./components/Weather";
+import Sports from "./components/Sports";
 
 function App() {
   const weather = useWeather();
@@ -40,8 +40,10 @@ function App() {
               <Notes />
               <Countdown />
             </div>
-            <div></div>
-            <div></div>
+            <div className="flex flex-col gap-4 lg:row-span-3 lg:grid lg:grid-rows-subgrid">
+              {" "}
+              <Sports />
+            </div>
           </main>
         </div>
       </div>
