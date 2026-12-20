@@ -1,4 +1,4 @@
-import { LOCATION } from "../data/Location";
+import { LOCATION } from "../data/WeatherLocation";
 import { describeWeather } from "../utils/weather";
 
 const pill =

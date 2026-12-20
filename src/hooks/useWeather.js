@@ -1,4 +1,4 @@
-import { LOCATION } from "../data/Location";
+import { LOCATION } from "../data/WeatherLocation";
 import useFetch from "./useFetch";
 
 const WEATHER_URL = "https://api.open-meteo.com/v1/forecast";
