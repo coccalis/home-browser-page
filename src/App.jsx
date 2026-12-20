@@ -5,15 +5,21 @@ import { FaChevronDown } from "react-icons/fa6";
 import Todos from "./components/Todos";
 import Notes from "./components/Notes";
 import Countdown from "./components/Countdown";
+import { useWeather } from "./hooks/useWeather";
+import Weather from "./components/Weather";
 
 function App() {
+  const weather = useWeather();
+
   return (
     <>
       <div className="min-h-screen px-6 py-8 font-sans text-cafe-ink">
         <div className="mx-auto flex max-w-6xl flex-col gap-4">
           <header className="flex min-h-svh flex-col items-center justify-center gap-6 px-6 py-8">
             <div className="w-full max-w-4xl">
-              <Hero>{/* <Weather /> */}</Hero>
+              <Hero>
+                <Weather {...weather} />
+              </Hero>
             </div>
 
             <div className="flex max-w-4xl flex-wrap justify-center gap-3">

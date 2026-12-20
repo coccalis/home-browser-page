@@ -7,8 +7,6 @@ import { IoIosClose } from "react-icons/io";
 
 const MS_PER_DAY = 86_400_000;
 
-// "2026-12-23" becomes midnight *local* time.
-// new Date("2026-12-23") would parse as UTC, which can land on the wrong day.
 function parseDate(str) {
   const [y, m, d] = str.split("-").map(Number);
   return new Date(y, m - 1, d);
@@ -17,7 +15,7 @@ function parseDate(str) {
 function daysUntil(str) {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
-  return Math.round((parseDate(str) - today) / MS_PER_DAY); // round absorbs daylight-saving shifts
+  return Math.round((parseDate(str) - today) / MS_PER_DAY);
 }
 
 function formatDate(str) {
@@ -65,7 +63,6 @@ export default function Countdown() {
 
   const remove = (id) => setCountdowns(countdowns.filter((c) => c.id !== id));
 
-  // ISO dates ("2026-12-23") sort correctly as plain strings
   const sorted = [...countdowns].sort((a, b) => a.date.localeCompare(b.date));
   const upcoming = sorted.filter((c) => daysUntil(c.date) >= 0);
   const past = sorted.filter((c) => daysUntil(c.date) < 0).reverse(); // most recent first
